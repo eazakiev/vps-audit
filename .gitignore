@@ -1,0 +1,66 @@
+# VPS Audit — локальные данные и артефакты, не предназначенные для Git.
+# Исходники .sh, контрольные суммы .sha256 и документация остаются в Git.
+
+# Отчёты реальных аудитов (могут содержать сведения об инфраструктуре)
+/audit-*.txt
+**/audit-*.txt
+**/audit-*.json
+**/vps-audit-report-*.txt
+/reports/
+/audit-reports/
+*.log
+*.log.*
+
+# Локальные настройки и секреты (шаблоны можно публиковать)
+.env
+.env.*
+!.env.example
+!.env.sample
+/vps-audit.conf
+/vps-audit.local.conf
+/config.local/
+/secrets/
+*.key
+*.pem
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# Временные файлы, копии и файлы редакторов (Vim / Neovim)
+*.tmp
+*.temp
+*.bak
+*.bak-*
+*.orig
+*.swp
+*.swo
+*~
+.netrwhist
+
+# Настройки IDE
+.idea/
+.vscode/
+
+# Системные файлы macOS / Windows
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+Desktop.ini
+
+# Локальные тестовые артефакты и кэши
+/coverage/
+/test-results/
+/.cache/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+.venv/
+
+# Локальные архивы резервных копий
+*.tar
+*.tar.gz
+*.tgz
+*.zip
